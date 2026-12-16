@@ -467,7 +467,7 @@ prosedür araması, maskeleme, self-check, insan onayı, ölçüm) **olduğu gib
 
 ### Sonunda elinizde ne olacak?
 ```
-final/benim_alanim/
+final/ibrahim_aktas/
 ├── alan.yaml          ← asistanın kimliği: kurum adı, konular (uzmanlar), araçlar       ZORUNLU
 ├── kurallar.md        ← ne zaman yanıtla / sor / insana aktar / reddet + 4 hazır cümle    ZORUNLU
 ├── uslup.md           ← nasıl yazar, neyi asla yazmaz                                    ZORUNLU
@@ -547,16 +547,16 @@ Fikirler: iç IT destek, İK izin ve bordro soruları, satın alma talepleri, ş
 ---
 
 ### Adım 3 · Şablonu kopyalayın (2 dk)
-**Komut** (`benim_alanim` yerine kendi adınızı verebilirsiniz; ASCII, boşluksuz, ör. `ik_izin`):
+**Komut** (`ibrahim_aktas` yerine kendi adınızı verebilirsiniz; ASCII, boşluksuz, ör. `ik_izin`):
 ```bash
-cp -r final/sablon final/benim_alanim
-cp final/SUNUM_SABLONU.md final/benim_alanim/SUNUM.md
+cp -r final/sablon final/ibrahim_aktas
+cp final/SUNUM_SABLONU.md final/ibrahim_aktas/SUNUM.md
 ```
 Şablonda konu adı `kategori_1`, araç adı `arac_1`. Bunları 2. ve 3. sorudaki adlarla değiştireceksiniz.
 Konu klasörünü ve veri dosyasını da şimdi yeniden adlandırın (örnek adlarla; kendi adlarınızı yazın):
 ```bash
-mv final/benim_alanim/prosedurler/kategori_1 final/benim_alanim/prosedurler/izin
-mv final/benim_alanim/veri/arac_1.json final/benim_alanim/veri/izin_bakiyesi.json
+mv final/ibrahim_aktas/prosedurler/kategori_1 final/ibrahim_aktas/prosedurler/izin
+mv final/ibrahim_aktas/veri/arac_1.json final/ibrahim_aktas/veri/izin_bakiyesi.json
 ```
 
 > **En önemli kural: adlar her yerde aynı olmalı.** Asistan dosyaları adlarla birbirine bağlar:
@@ -575,7 +575,7 @@ mv final/benim_alanim/veri/arac_1.json final/benim_alanim/veri/izin_bakiyesi.jso
 ---
 
 ### Adım 4 · `alan.yaml` (8 dk)
-`final/benim_alanim/alan.yaml`'ı açın ve yukarıdan aşağı doldurun:
+`final/ibrahim_aktas/alan.yaml`'ı açın ve yukarıdan aşağı doldurun:
 
 | Satır | Ne yazılır | Örnekte |
 |---|---|---|
@@ -600,7 +600,7 @@ mv final/benim_alanim/veri/arac_1.json final/benim_alanim/veri/izin_bakiyesi.jso
 
 ✅ **Kontrol: klasörünüzü denetleyin** (model çağırmaz, 2 saniye). Bu komutu her adımdan sonra tekrar çalıştırabilirsiniz:
 ```bash
-python final/alan_kontrol.py final/benim_alanim/alan.yaml
+python final/alan_kontrol.py final/ibrahim_aktas/alan.yaml
 ```
 Betik bütün dosyalara bakar ve sorunları Türkçe, dosya ve satır adıyla yazar:
 - ❌ **sorun:** düzeltmeden çalışmaz (ör. `test_seti.csv satır 3 (A02): beklenen_kategori 'izni' tanımlı değil`).
@@ -661,7 +661,7 @@ Bu konu IT destek asistanının kapsamı dışında. Cihaz, şifre, VPN ve yetki
 - kesinlikle çözülür
 ```
 
-✅ **Kontrol:** `python final/alan_kontrol.py final/benim_alanim/alan.yaml` → `kurallar.md` ve `uslup.md` için ❌ kalmamalı.
+✅ **Kontrol:** `python final/alan_kontrol.py final/ibrahim_aktas/alan.yaml` → `kurallar.md` ve `uslup.md` için ❌ kalmamalı.
 
 ---
 
@@ -731,7 +731,7 @@ I07,"Laptopumun ekranı kırıldı, değiştirilmesi gerekiyor.",P0002,donanim,,
 4. *(Tek ↔ çok karşılaştırması için)* **İki konulu** bir talep: `beklenen_kategori` ana konu, `ikinci_konu` öteki konu.
    Örnekte: `I08,"Laptopum çok yavaşladı, bir de VPN'e bağlanamıyorum.",P0003,donanim,erisim,yanitla,...`
 
-✅ **Kontrol:** `python final/alan_kontrol.py final/benim_alanim/alan.yaml` → hiç ❌ kalmamalı; sonunda
+✅ **Kontrol:** `python3 final/alan_kontrol.py final/ibrahim_aktas/alan.yaml` → hiç ❌ kalmamalı; sonunda
 `✅ Dosyalar tamam` yazmalı.
 
 ---
@@ -739,11 +739,11 @@ I07,"Laptopumun ekranı kırıldı, değiştirilmesi gerekiyor.",P0002,donanim,,
 ### Adım 10 · Çalıştırın ve ölçün (5 dk)
 **Komut (Terminal 3):**
 ```bash
-python final/alan_kontrol.py final/benim_alanim/alan.yaml  # önce son bir kontrol: ✅ Dosyalar tamam
-export ALAN=final/benim_alanim/alan.yaml
-PYTHONPATH=src python -m asistan.rag.indeksle             # prosedür yazmadıysanız da çalıştırın
-python eval/calistir.py --set alan --model bulut           # tek ajan
-python eval/calistir.py --set alan --model bulut --mod cok # çok ajan
+python final/alan_kontrol.py final/ibrahim_aktas/alan.yaml  # önce son bir kontrol: ✅ Dosyalar tamam
+export ALAN=final/ibrahim_aktas/alan.yaml
+PYTHONPATH=src python3 -m asistan.rag.indeksle             # prosedür yazmadıysanız da çalıştırın
+python3 eval/calistir.py --set alan --model bulut           # tek ajan
+python3 eval/calistir.py --set alan --model bulut --mod cok # çok ajan
 unset ALAN
 ```
 ✅ **Görmelisiniz:** Her test satırı için bir satır; en altta özet. Bir satırı okumak:
@@ -758,7 +758,7 @@ Bir satır ✗ çıktıysa üç olasılık var; hangisi olduğunu bulun:
 - **Kural:** konu doğru ama karar yanlış (`dav` yanlış) → `kurallar.md`'ye bir madde ekleyin.
 - **Beklenti:** asistanın kararı aslında makul → beklentinizi tartışın (sunumda iyi bir örnek olur).
 
-**Arayüzde denemek isterseniz:** Terminal 2'de Ctrl+C, sonra `export ALAN=final/benim_alanim/alan.yaml` ve `streamlit run app.py`.
+**Arayüzde denemek isterseniz:** Terminal 2'de Ctrl+C, sonra `export ALAN=final/ibrahim_aktas/alan.yaml` ve `streamlit run app.py`.
 **Müşteri no** kutusuna kendi kullanıcı numaranızı (ör. `K0001`), talep kutusuna kendi talebinizi yazın.
 (Sayfa başlığı "Örnek Bank" kalır; arkadaki alan sizinki.) Bitince Terminal 2'de Ctrl+C, `unset ALAN`, `streamlit run app.py`.
 
@@ -796,7 +796,7 @@ Komutlar çalışırken başka bir hata alırsanız:
 ## 8. Görev 4 · Final sunumu
 
 **Ne zaman:** 15:05. **Süre:** 5 dk sunum + 3 dk soru (sınıf kalabalıksa eğitmen 4 + 2 diyebilir).
-**Dosya:** `final/benim_alanim/SUNUM.md` (Lab 3, Adım 3'te kopyaladınız). Tek sayfa; her başlıkta 2–4 madde yeter.
+**Dosya:** `final/ibrahim_aktas/SUNUM.md` (Lab 3, Adım 3'te kopyaladınız). Tek sayfa; her başlıkta 2–4 madde yeter.
 
 ### Başlık başlık ne yazacaksınız
 

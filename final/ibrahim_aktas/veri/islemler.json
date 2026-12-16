@@ -1,0 +1,25 @@
+[
+  {
+    "kullanici_no": "K0001",
+    "ad_soyad": "Deniz Deneme",
+    "islemler": [
+      {"tarih": "2026-12-10", "tur": "para_yatirma", "tutar": 2000.00, "kanal": "mobil", "durum": "gerceklesti", "hesap_no": "VDZ-1001"},
+      {"tarih": "2026-12-05", "tur": "para_cekme", "tutar": 1500.00, "kanal": "ATM", "durum": "gerceklesti", "hesap_no": "VDZ-1001"}
+    ]
+  },
+  {
+    "kullanici_no": "K0002",
+    "ad_soyad": "Ece Kurmaca",
+    "islemler": [
+      {"tarih": "2026-12-08", "tur": "havale", "tutar": 2500.00, "kanal": "internet", "durum": "gerceklesti", "hesap_no": "VDZ-1002"}
+    ]
+  },
+  {
+    "kullanici_no": "K0003",
+    "ad_soyad": "Can Prova",
+    "islemler": [
+      {"tarih": "2026-12-12", "tur": "para_yatirma", "tutar": 5000.00, "kanal": "ATM", "durum": "gerceklesti", "hesap_no": "VDZ-1003"},
+      {"tarih": "2026-12-01", "tur": "para_cekme", "tutar": 800.00, "kanal": "mobil", "durum": "gerceklesti", "hesap_no": "VDZ-1003"}
+    ]
+  }
+]

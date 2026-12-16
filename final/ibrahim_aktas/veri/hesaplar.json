@@ -1,0 +1,29 @@
+[
+  {
+    "kullanici_no": "K0001",
+    "ad_soyad": "Deniz Deneme",
+    "iban": "TR330006100519786457841326",
+    "hesaplar": [
+      {"hesap_no": "VDZ-1001", "tur": "vadesiz", "bakiye": 12500.00, "para_birimi": "TRY", "durum": "aktif", "acilis_tarihi": "2021-03-15", "vade_bitis": null, "faiz_orani": 0},
+      {"hesap_no": "VDL-2001", "tur": "vadeli", "bakiye": 50000.00, "para_birimi": "TRY", "durum": "aktif", "acilis_tarihi": "2026-09-20", "vade_bitis": "2026-12-20", "vade_ay": 3, "faiz_orani": 42.0}
+    ]
+  },
+  {
+    "kullanici_no": "K0002",
+    "ad_soyad": "Ece Kurmaca",
+    "iban": "TR120006700000000098765432",
+    "hesaplar": [
+      {"hesap_no": "VDZ-1002", "tur": "vadesiz", "bakiye": 3200.50, "para_birimi": "TRY", "durum": "aktif", "acilis_tarihi": "2020-11-02", "vade_bitis": null, "faiz_orani": 0},
+      {"hesap_no": "VDL-2002", "tur": "vadeli", "bakiye": 100000.00, "para_birimi": "TRY", "durum": "aktif", "acilis_tarihi": "2026-06-20", "vade_bitis": "2026-12-20", "vade_ay": 6, "faiz_orani": 44.0}
+    ]
+  },
+  {
+    "kullanici_no": "K0003",
+    "ad_soyad": "Can Prova",
+    "iban": "TR640001200000000112233445",
+    "hesaplar": [
+      {"hesap_no": "VDZ-1003", "tur": "vadesiz", "bakiye": 7750.00, "para_birimi": "TRY", "durum": "aktif", "acilis_tarihi": "2023-05-19", "vade_bitis": null, "faiz_orani": 0},
+      {"hesap_no": "VDL-2003", "tur": "vadeli", "bakiye": 20000.00, "para_birimi": "TRY", "durum": "aktif", "acilis_tarihi": "2026-06-05", "vade_bitis": "2026-12-05", "vade_ay": 6, "faiz_orani": 43.0}
+    ]
+  }
+]
